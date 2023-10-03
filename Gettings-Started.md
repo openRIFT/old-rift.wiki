@@ -1,4 +1,4 @@
-# Where the hell are these repos and where are they?
+# What the hell are these repos and where are they?
 
 Don't be startled, a repo is basically just a URL that ends with `.bal`. <br>
 Now since this is a new program, there aren't many repos, but an example one is `https://kinda-stormy.github.io/list.bal`
