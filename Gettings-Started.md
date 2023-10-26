@@ -9,4 +9,4 @@ You may also use a customizable web interface by pressing shift.
 
 ## Where are the files I downloaded?
 
-For now, they are located in they are located in the `userFiles/` folder of the program's directory.
+For now, they are located in they are located in the folder of the program's directory.
