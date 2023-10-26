@@ -1,4 +1,4 @@
-# What the hell are these repos and where are they?
+# What are these repos?
 
 Don't be startled, a repo is basically just a URL that ends with `.rift`. <br>
 
