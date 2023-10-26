@@ -1,6 +1,6 @@
 # What are these repos?
 
-Don't be startled, a repo is basically just a URL that ends with `.rift`. <br>
+Don't be startled, a repo is basically just a URL that ends with `repo.rift`. <br>
 
 ## How do I control the program?
 
